@@ -50,7 +50,7 @@ defmodule Website.MixProject do
       {:lumis_wasm_bundle_web, "== 0.1.2"},
       {:lumis_wasm_yaml, "== 0.26.5"},
       {:lumis_wasm_bash, "== 0.26.8"},
-      {:yaml_elixir, "== 2.12.2"},
+      {:yaml_elixir, "== 2.13.0"},
       {:nimble_publisher, "== 2.2.0"},
 
       # Monitoring and Telemetry
