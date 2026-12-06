@@ -68,7 +68,7 @@ defmodule Website.MixProject do
        depth: 1},
 
       # Utilities
-      {:gettext, "== 1.0.2"},
+      {:gettext, "== 1.1.0"},
       {:jason, "== 1.4.5"},
       {:dns_cluster, "== 0.3.1"},
       {:floki, "== 0.38.5"},
