@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "daisyui": "5.8.3",
-    "playwright": "1.65.2",
+    "playwright": "1.66.0",
     "standard": "17.1.2"
   }
 }
