@@ -35,7 +35,7 @@ defmodule Website.MixProject do
   defp deps do
     [
       # Core
-      {:phoenix, "== 1.8.18"},
+      {:phoenix, "== 1.8.19"},
       {:phoenix_html, "== 4.4.0"},
       {:phoenix_live_view, "== 1.2.16"},
       {:bandit, "== 1.16.0"},
