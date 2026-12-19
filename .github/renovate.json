@@ -16,6 +16,13 @@
         "mix"
       ],
       "rangeStrategy": "pin"
+    },
+    {
+      "matchDepNames": [
+        "bun",
+        "oven/bun"
+      ],
+      "groupName": "Bun"
     }
   ]
 }
