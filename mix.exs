@@ -44,7 +44,7 @@ defmodule Website.MixProject do
       {:phoenix_seo, "== 0.3.3"},
       {:atomex, "== 0.5.1"},
       {:mdex, "== 0.16.1"},
-      {:lumis, "== 0.10.14"},
+      {:lumis, "== 0.10.15"},
       {:lumis_wasm_elixir, "== 0.26.11"},
       {:lumis_wasm_comment, "== 0.26.2"},
       {:lumis_wasm_bundle_web, "== 0.1.2"},
