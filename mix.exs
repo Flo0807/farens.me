@@ -46,7 +46,7 @@ defmodule Website.MixProject do
       {:mdex, "== 0.16.1"},
       {:lumis, "== 0.10.15"},
       {:lumis_wasm_elixir, "== 0.26.11"},
-      {:lumis_wasm_comment, "== 0.26.2"},
+      {:lumis_wasm_comment, "== 0.26.6"},
       {:lumis_wasm_bundle_web, "== 0.1.2"},
       {:lumis_wasm_yaml, "== 0.26.5"},
       {:lumis_wasm_bash, "== 0.26.8"},
